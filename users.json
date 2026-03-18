@@ -1,0 +1,13 @@
+{
+  "abc@gmail.com": {
+    "password": "abc123",
+    "profile": {},
+    "history_file": "abc@gmail.com_history.json"
+  },
+  "sri": {
+    "password": "abc123"
+  },
+  "abcd@gmail.com": {
+    "password": "abcd"
+  }
+}
